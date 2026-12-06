@@ -20,7 +20,7 @@
 
 <div class="summary">
   <strong>The short version</strong>
-  <p>We don't collect any information about you. There are no accounts and no developer servers, and your games stay on your iPhone. The free version shows ads from Google, and Google's ad software receives some device data to do that. Subscribers see no ads.</p>
+  <p>We don't collect any information about you. There are no accounts and no developer servers, and your games stay on your iPhone. The free version shows ads from Google, and Google's ad software receives some device data to do that. It may also show cards for other independent apps through Kickstart Exchange, which counts views and taps for each app without identifying you. Subscribers see no ads unless they choose to turn on recommendations for other indie apps.</p>
 </div>
 
 <section>
@@ -43,7 +43,7 @@
     <li>Precise location, contacts, photos or anything else from your iPhone</li>
   </ul>
   <p>We are not able to identify who you are or see how you play.</p>
-  <div class="callout">The one exception to "nothing leaves your iPhone" is advertising in the free version. Google's ad software receives some device data directly; we never see it. Sections 04 and 05 explain exactly what.</div>
+  <div class="callout">The one exception to "nothing leaves your iPhone" is advertising in the free version. Google's ad software receives some device data directly, and Kickstart Exchange receives a little information about the App itself; we never see either. Sections 04 and 05 explain exactly what.</div>
 </section>
 
 <section>
@@ -66,16 +66,17 @@
 <section>
   <div class="section-label">04</div>
   <h2>Network Requests</h2>
-  <p>The App only connects to Apple and Google. It never contacts a server run by us.</p>
+  <p>The App only connects to Apple, Google and Kickstart Exchange. It never contacts a server run by us.</p>
   <table class="data">
     <thead><tr><th>Who</th><th>Data sent</th><th>Why</th></tr></thead>
     <tbody>
       <tr><td>Apple App Store</td><td>Handled by Apple when you buy or restore the subscription</td><td>Process the purchase and confirm whether your subscription is active</td></tr>
       <tr><td>Google AdMob<br>(free version only)</td><td>IP address (which can show approximate location), a device or advertising identifier, the App's name, and the ads you see and tap</td><td>Show and measure ads, and prevent ad fraud</td></tr>
       <tr><td>Google consent service<br>(EEA, UK and Switzerland)</td><td>Your region and your consent choice</td><td>Ask for, and remember, your consent to personalized ads</td></tr>
+      <tr><td>Kickstart Exchange<br>(free version only)</td><td>The App's name and version, your device platform, your App Store country, and which cards are shown and tapped, counted per app. Apple's signed proof that the App is a genuine copy is checked and then discarded. Your IP address is seen in transit but not stored.</td><td>Show cards for other independent apps and count their views and taps</td></tr>
     </tbody>
   </table>
-  <p>Subscribers make no requests to Google at all. How Google handles this data is set out in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>; we have no control over it.</p>
+  <p>Subscribers make no requests to Google at all, and none to Kickstart Exchange unless they turn on <em>Show indie app recommendations</em> in Settings. How Google handles this data is set out in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. How Kickstart Exchange handles it is set out in <a href="https://exchange.kickstart.tools/privacy">Kickstart Exchange's privacy notice</a>. We have no control over either.</p>
 </section>
 
 <section>
@@ -84,6 +85,7 @@
   <p>If you don't subscribe, the App shows a full-screen ad between games, never during one. Google may combine data from the App with data from other apps and sites that use its services.</p>
   <p>The App does not ask for permission to track you across other companies' apps and websites. Unless you have allowed tracking elsewhere, iOS keeps your advertising identifier hidden and Google shows ads that are less personalized.</p>
   <p>In the European Economic Area, the United Kingdom and Switzerland, the App asks for your consent before ads are personalized. You can change your answer at any time under <em>Settings → Ad privacy choices</em> in the App.</p>
+  <p>The free version may also show a small card for another independent app on the Daily and Classic screens, at the end of a game and in Settings, never during a game. These cards come from Kickstart Exchange, a cross-promotion network for independent Apple developers run by Hudson Heavy Industries Ltd. Kickstart Exchange doesn't identify or track you or your device; it counts views and taps for each app as a whole. Subscribers don't see these cards unless they turn on <em>Settings → Show indie app recommendations</em>, and even then never at the end of a game. See <a href="https://exchange.kickstart.tools/privacy">Kickstart Exchange's privacy notice</a> for details.</p>
 </section>
 
 <section>
@@ -101,10 +103,11 @@
 <section>
   <div class="section-label">07</div>
   <h2>Third-Party Software</h2>
-  <p>The App includes exactly two pieces of third-party software, both from Google and both used only for ads in the free version:</p>
+  <p>The App includes exactly three pieces of third-party software, all used only for ads in the free version:</p>
   <ul>
-    <li>Google Mobile Ads SDK (AdMob), which shows the ads</li>
+    <li>Google Mobile Ads SDK (AdMob), which shows the full-screen ads</li>
     <li>Google User Messaging Platform, which asks for consent where required</li>
+    <li>Kickstart Exchange SDK, which shows the cards for other independent apps</li>
   </ul>
   <p>The App contains no analytics, crash-reporting or tracking software of our own. Apple may share anonymous App Store statistics and crash reports with us if you've opted in to sharing with developers in your iPhone's settings; that is covered by Apple's privacy policy.</p>
 </section>
@@ -119,7 +122,7 @@
   <div class="section-label">09</div>
   <h2>Your Choices &amp; Deleting Your Data</h2>
   <ul>
-    <li>Subscribe to remove ads and stop all requests to Google.</li>
+    <li>Subscribe to remove ads and stop all requests to Google, and to Kickstart Exchange unless you turn on indie app recommendations.</li>
     <li>Limit ad tracking in iOS under <em>Settings → Privacy &amp; Security → Tracking</em>.</li>
     <li>Review data Google uses for ads at <a href="https://myadcenter.google.com/">My Ad Center</a>.</li>
     <li>Delete the App to erase everything it stored on your iPhone.</li>
