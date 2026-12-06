@@ -1,6 +1,6 @@
-# SubLocKu site
+# SuBlocKu site
 
-Support page, privacy policy and terms of use for the SubLocKu iPhone app.
+Support page, privacy policy and terms of use for the SuBlocKu iPhone app.
 
 [View as webpage](https://madsteer.github.io/sublocku-site/)
 

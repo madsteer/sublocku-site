@@ -15,7 +15,7 @@ labels: bug
 **Environment**
 - iPhone model:
 - iOS version:
-- SubLocKu version:
+- SuBlocKu version:
 - Mode (Daily / Classic), and the puzzle's date if Daily:
 
 **Additional context**
